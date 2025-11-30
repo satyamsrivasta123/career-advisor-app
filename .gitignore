@@ -1,0 +1,16 @@
+ 
+# Dependencies
+/node_modules
+/career-advisor-backend/node_modules
+
+# Build folder
+/dist
+
+# Environment variables
+.env
+/career-advisor-backend/.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
